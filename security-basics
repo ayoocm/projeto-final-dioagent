@@ -1,0 +1,54 @@
+# Fundamentos de segurança da informação
+
+## Vulnerabilidade, ameaça e risco
+
+**Vulnerabilidade** é uma fraqueza em software, configuração, processo ou controle que pode ser aproveitada ou causar um evento indesejado.
+
+**Ameaça** é uma circunstância, agente ou evento capaz de causar dano a um ativo.
+
+**Risco** combina a possibilidade de um evento ocorrer com as consequências para a organização. A avaliação deve considerar contexto, exposição, controles e impacto; não basta identificar uma falha em abstrato.
+
+## Tríade CIA
+
+- **Confidencialidade:** somente pessoas e sistemas autorizados acessam a informação.
+- **Integridade:** dados e sistemas permanecem corretos e protegidos contra alteração indevida.
+- **Disponibilidade:** sistemas e informações permanecem acessíveis quando necessários.
+
+Um achado pode afetar uma, duas ou as três dimensões. Explique o efeito real no cenário, sem presumir impacto máximo.
+
+## Princípios de segurança
+
+- Menor privilégio: conceder somente as permissões necessárias.
+- Defesa em profundidade: combinar controles preventivos, detectivos e corretivos.
+- Segurança por padrão: configurações iniciais devem ser restritivas.
+- Separação de ambientes: desenvolvimento, homologação e produção devem ser isolados.
+- Gestão de vulnerabilidades: inventariar, priorizar, corrigir e validar.
+- Atualização: manter sistemas, bibliotecas e dependências suportados.
+- Gestão de segredos: não armazenar credenciais em código ou logs.
+- Monitoramento: centralizar registros relevantes e proteger sua integridade.
+- Resiliência: manter backups testados e planos de recuperação.
+
+## Segurança de aplicações
+
+- Use consultas parametrizadas para interagir com bancos de dados.
+- Faça validação de entrada conforme o tipo e a finalidade do dado.
+- Codifique a saída de acordo com o contexto para reduzir riscos de injeção no navegador.
+- Implemente autenticação robusta, MFA quando apropriado e gestão segura de sessão.
+- Aplique autorização no servidor em cada operação sensível.
+- Trate erros sem revelar detalhes internos.
+- Armazene senhas com algoritmos próprios para hash de senhas, com parâmetros atuais e salts únicos.
+- Faça revisão de dependências e mantenha componentes suportados.
+
+## Referenciais
+
+- OWASP Top 10: riscos comuns em aplicações web.
+- OWASP ASVS: requisitos verificáveis de segurança de aplicações.
+- CWE: catálogo de tipos de fraquezas de software.
+- CVSS: sistema para expressar características e severidade técnica de vulnerabilidades.
+- MITRE ATT&CK: base de conhecimento de táticas e técnicas observadas em atividades adversárias.
+
+Esses referenciais têm finalidades diferentes. Não classifique automaticamente toda vulnerabilidade como uma técnica ATT&CK. Use a referência que melhor descreve o achado e explique a relação.
+
+## Avaliação consistente
+
+Registre evidências, impacto, probabilidade, severidade, controles existentes e incertezas. A classificação deve ser proporcional ao contexto do ativo. Uma vulnerabilidade em um laboratório local não tem necessariamente o mesmo risco operacional que a mesma condição em um serviço público de produção.
