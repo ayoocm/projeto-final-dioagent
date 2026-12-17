@@ -71,6 +71,9 @@ senha com salt usando Argon2id ou scrypt e verifique o hash após buscar o usuá
 
 <img width="1064" height="338" alt="image" src="https://github.com/user-attachments/assets/c6612d19-855b-4776-a97b-cd2166f18994" />
 
+<img width="858" height="325" alt="image" src="https://github.com/user-attachments/assets/0c6073e6-8caf-4f47-9284-89de6ba60f9d" />
+
+
 <img width="1083" height="383" alt="image" src="https://github.com/user-attachments/assets/45df0aca-9b04-42e2-873b-18176d8f873a" />
 
 <img width="1099" height="327" alt="image" src="https://github.com/user-attachments/assets/195dee3b-934f-4e06-ba66-f53c740915d1" />
