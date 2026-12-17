@@ -59,10 +59,20 @@ senha com salt usando Argon2id ou scrypt e verifique o hash após buscar o usuá
 
 ## Evidências
 
-!(image.png)
-!(image-1.png)
-!(image-2.png)
-!(image-4.png)
-!(image-5.png)
-!(image-6.png)
-!(image-7.png)
+<img width="903" height="208" alt="image" src="https://github.com/user-attachments/assets/4e313304-77e6-4de0-85e0-35b911ebf154" />
+
+<img width="1106" height="478" alt="image" src="https://github.com/user-attachments/assets/789d07e6-55b4-4083-94f0-846f7aa90602" />
+
+<img width="916" height="474" alt="image" src="https://github.com/user-attachments/assets/50f0cdd8-9aa2-4dd3-889d-39773fa0af54" />
+
+<img width="538" height="485" alt="image" src="https://github.com/user-attachments/assets/df5f6763-30fe-4ca0-b54f-90cd283e6084" />
+
+<img width="925" height="445" alt="image" src="https://github.com/user-attachments/assets/a1a2f916-12de-43f3-b94f-0a1a5c7908e6" />
+
+<img width="1064" height="338" alt="image" src="https://github.com/user-attachments/assets/c6612d19-855b-4776-a97b-cd2166f18994" />
+
+<img width="1083" height="383" alt="image" src="https://github.com/user-attachments/assets/45df0aca-9b04-42e2-873b-18176d8f873a" />
+
+<img width="1099" height="327" alt="image" src="https://github.com/user-attachments/assets/195dee3b-934f-4e06-ba66-f53c740915d1" />
+
+
